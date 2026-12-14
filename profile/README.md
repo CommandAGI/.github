@@ -4,6 +4,12 @@ Open CAD, multiphysics simulation, hardware drivers, and robot control infrastru
 
 [commandagi.com](https://commandagi.com) · [Documentation](https://commandagi.com/docs) · [@commandAGI](https://x.com/commandAGI) · `hello@commandagi.com`
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CommandAGI/.github/main/profile/assets/commandagi-overview.jpg" width="100%" alt="CommandAGI environments and CAD/EDA/simulation outputs: humanoid CNC tending, wet-lab plate handling, machined aluminum PCB enclosure, and 3D print farm" />
+  <br />
+  <em>Clockwise from top-left: Unitree G1 CNC tending in Rapier3D, automated wet-lab bench, 3D print farm replay, and parametric CNC-machined PCB enclosure.</em>
+</p>
+
 ---
 
 ## Core Repositories
