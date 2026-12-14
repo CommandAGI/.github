@@ -2,7 +2,7 @@
 
 Building the infrastructure for a world under command — the intelligence to see what's moving, the tools to act, and the connections and experience to get it done across markets, companies, software, and the physical world.
 
-**Make anything happen.** *Simple at the surface. Comprehensive underneath. The work is the proof.*
+**Make anything happen.**
 
 [commandagi.com](https://commandagi.com) · [Documentation](https://commandagi.com/docs) · [@commandAGI](https://x.com/commandAGI) · `hello@commandagi.com`
 
